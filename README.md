@@ -22,7 +22,7 @@
 const sahil = {
   role: "Frontend Developer",
   location: "Ajmer, India",
-  currentlyLearning: ["Modern CSS", "JavaScript (deep dive)"],
+  currentlyLearning: ["Modern CSS"],
   currentlyBuilding: "Responsive websites & small web apps",
   funFact: "I like making boring UIs look good ✨",
 };

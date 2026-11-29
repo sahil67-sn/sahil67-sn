@@ -13,15 +13,9 @@
 <g><rect x="-26.5" y="-14" width="53" height="28" rx="14" fill="#0d1530" stroke="#f97316" stroke-width="1.5"/>
 <text y="5" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf7">CSS</text>
 <animateMotion dur="14s" begin="-7.00s" repeatCount="indefinite" path="M 450 135 a 95 95 0 1 1 0 190 a 95 95 0 1 1 0 -190"/></g>
-<g><rect x="-58.0" y="-14" width="116" height="28" rx="14" fill="#0d1530" stroke="#58a6ff" stroke-width="1.5"/>
-<text y="5" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf7">JavaScript</text>
-<animateMotion dur="22s" begin="0.00s" repeatCount="indefinite" path="M 450 75 a 155 155 0 1 1 0 310 a 155 155 0 1 1 0 -310"/></g>
-<g><rect x="-35.5" y="-14" width="71" height="28" rx="14" fill="#0d1530" stroke="#58a6ff" stroke-width="1.5"/>
-<text y="5" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf7">React</text>
-<animateMotion dur="22s" begin="-7.33s" repeatCount="indefinite" path="M 450 75 a 155 155 0 1 1 0 310 a 155 155 0 1 1 0 -310"/></g>
 <g><rect x="-26.5" y="-14" width="53" height="28" rx="14" fill="#0d1530" stroke="#58a6ff" stroke-width="1.5"/>
 <text y="5" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Git</text>
-<animateMotion dur="22s" begin="-14.67s" repeatCount="indefinite" path="M 450 75 a 155 155 0 1 1 0 310 a 155 155 0 1 1 0 -310"/></g>
+<animateMotion dur="22s" begin="0.00s" repeatCount="indefinite" path="M 450 75 a 155 155 0 1 1 0 310 a 155 155 0 1 1 0 -310"/></g>
 <g><rect x="-35.5" y="-14" width="71" height="28" rx="14" fill="#0d1530" stroke="#a78bfa" stroke-width="1.5"/>
 <text y="5" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf7">Figma</text>
 <animateMotion dur="32s" begin="0.00s" repeatCount="indefinite" path="M 450 15 a 215 215 0 1 1 0 430 a 215 215 0 1 1 0 -430"/></g>
