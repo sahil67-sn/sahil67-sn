@@ -12,18 +12,25 @@
 
 <img src="https://komarev.com/ghpvc/?username=sahil67-sn&label=Profile+Views&color=7C3AED&style=flat-square" alt="Profile Views" />
 
+<br/><br/>
+
+**[Projects](#-featured-projects)** · **[Tech](#-my-tech-orbit)** · **[Stats](#-github-stats)** · **[Contact](#-lets-connect)**
+
 </div>
 
 ---
 
 ## 👋 About Me
 
+I'm a frontend developer from Ajmer who likes turning plain pages into clean, fast and easy-to-use interfaces. I build responsive websites, and I'm now moving into small web apps with real data behind them.
+
 ```js
 const sahil = {
   role: "Frontend Developer",
   location: "Ajmer, India",
-  currentlyLearning: ["Modern CSS"],
+  currentlyLearning: ["Modern CSS", "JavaScript (ES modules)", "Firebase"],
   currentlyBuilding: "Responsive websites & small web apps",
+  languages: ["English", "हिंदी"],
   funFact: "I like making boring UIs look good ✨",
 };
 ```
@@ -36,6 +43,17 @@ const sahil = {
 
 <img src="https://raw.githubusercontent.com/sahil67-sn/sahil67-sn/main/assets/orbit.svg" alt="Tech skills orbiting around me" width="85%" />
 
+<br/>
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+
 </div>
 
 ---
@@ -44,8 +62,20 @@ const sahil = {
 
 | Project | What it is | Tech | Links |
 | :-- | :-- | :-- | :-- |
-| **Project One** | My Assignments | `HTML` `CSS` | [Live](https://sahil67-sn.github.io/Assignments_/) |
-| **Project Two** | SR Mattress | `HTML` `CSS` | Coming soon |
+| **🛏️ SR Mattress** | Bilingual (English + हिंदी) website for a mattress maker in Ajmer, with an admin dashboard to update prices and stock | `HTML` `CSS` `JavaScript` `Firebase` | [Live](https://srmattress.vercel.app/) |
+| **📚 My Assignments** | A collection of my HTML & CSS practice work | `HTML` `CSS` | [Live](https://sahil67-sn.github.io/Assignments_/) |
+
+<details>
+<summary><b>✨ SR Mattress highlights</b></summary>
+
+<br/>
+
+- 🌐 Every page in English and Hindi, with a language switch
+- 💬 WhatsApp enquiry form that opens a ready-made message
+- 🔐 Private admin page: change prices, mark products out of stock, add new products
+- 📱 Fully responsive, no framework, no build step
+
+</details>
 
 ---
 
@@ -65,6 +95,8 @@ const sahil = {
 ---
 
 ## 🤝 Let's Connect
+
+Have a website idea or want to work together? I'm happy to chat.
 
 <div align="center">
 
