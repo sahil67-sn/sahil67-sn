@@ -4,17 +4,24 @@
 
 <br/>
 
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&lines=Frontend+Developer+from+Ajmer;I+turn+plain+pages+into+clean+interfaces;Building+fast%2C+responsive+websites;Now+learning+Firebase+%26+modern+CSS" alt="Typing animation" />
+</a>
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Frontend-Developer-58A6FF?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/Open%20to-Learning-A78BFA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Collabs-A78BFA?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Based%20in-Ajmer-F472B6?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=sahil67-sn&label=Profile+Views&color=7C3AED&style=flat-square" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/sahil67-sn?label=Followers&style=flat-square&color=58A6FF&logo=github" alt="Followers" />
 
 <br/><br/>
 
-**[Projects](#-featured-projects)** · **[Tech](#-my-tech-orbit)** · **[Stats](#-github-stats)** · **[Contact](#-lets-connect)**
+**[About](#-about-me)** · **[Projects](#-featured-projects)** · **[Tech](#-my-tech-orbit)** · **[Stats](#-github-stats)** · **[Contact](#-lets-connect)**
 
 </div>
 
@@ -22,18 +29,28 @@
 
 ## 👋 About Me
 
-I'm a frontend developer from Ajmer who likes turning plain pages into clean, fast and easy-to-use interfaces. I build responsive websites, and I'm now moving into small web apps with real data behind them.
+I'm a frontend developer from Ajmer who likes turning plain pages into clean, fast and easy-to-use interfaces. I build responsive websites for real local businesses, and I'm now moving into small web apps with real data behind them.
 
 ```js
 const sahil = {
   role: "Frontend Developer",
-  location: "Ajmer, India",
+  location: "Ajmer, India 🇮🇳",
   currentlyLearning: ["Modern CSS", "JavaScript (ES modules)", "Firebase"],
   currentlyBuilding: "Responsive websites & small web apps",
   languages: ["English", "हिंदी"],
+  lookingFor: "Freelance projects & people to build with",
   funFact: "I like making boring UIs look good ✨",
 };
 ```
+
+### 🎯 What I can build for you
+
+| | |
+| :-- | :-- |
+| 🌐 **Business websites** | Clean, fast, mobile-first sites for shops and small businesses |
+| 🈳 **Bilingual sites** | English + हिंदी with a simple language switch |
+| 🛠️ **Admin dashboards** | Update prices, stock or content yourself, no coding needed |
+| 💬 **WhatsApp-ready pages** | Enquiry forms that open a ready-made WhatsApp message |
 
 ---
 
@@ -60,10 +77,30 @@ const sahil = {
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Tech | Links |
-| :-- | :-- | :-- | :-- |
-| **🛏️ SR Mattress** | Bilingual (English + हिंदी) website for a mattress maker in Ajmer, with an admin dashboard to update prices and stock | `HTML` `CSS` `JavaScript` `Firebase` | [Live](https://srmattress.vercel.app/) |
-| **📚 My Assignments** | A collection of my HTML & CSS practice work | `HTML` `CSS` | [Live](https://sahil67-sn.github.io/Assignments_/) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛏️ SR Mattress
+Bilingual (English + हिंदी) website for a mattress maker in Ajmer, with an admin dashboard to update prices and stock.
+
+`HTML` `CSS` `JavaScript` `Firebase`
+
+**[🔗 Live Site](https://srmattress.vercel.app/)**
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 My Assignments
+A collection of my HTML & CSS practice work, where I learned layouts, Flexbox, Grid and responsive design.
+
+`HTML` `CSS`
+
+**[🔗 Live Site](https://sahil67-sn.github.io/Assignments_/)**
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>✨ SR Mattress highlights</b></summary>
@@ -76,6 +113,15 @@ const sahil = {
 - 📱 Fully responsive, no framework, no build step
 
 </details>
+
+---
+
+## 🌱 Currently
+
+- 🔭 Learning **Modern CSS** and **Firebase**
+- 🛠️ Building responsive websites & small data-driven web apps
+- 🤝 Open to freelance work and collaborations
+- 💡 Next goal: ship a project with login, database and a live dashboard
 
 ---
 
@@ -96,7 +142,7 @@ const sahil = {
 
 ## 🤝 Let's Connect
 
-Have a website idea or want to work together? I'm happy to chat.
+Have a website idea or want to work together? I'm happy to chat. Aap Hindi mein bhi baat kar sakte hain 🙂
 
 <div align="center">
 
@@ -106,5 +152,9 @@ Have a website idea or want to work together? I'm happy to chat.
 <br/><br/>
 
 *"Make it work, make it right, make it pretty."*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="" />
 
 </div>
