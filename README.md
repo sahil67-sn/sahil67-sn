@@ -21,7 +21,7 @@
 
 <br/><br/>
 
-**[About](#-about-me)** · **[Projects](#-featured-projects)** · **[Tech](#-my-tech-orbit)** · **[Stats](#-github-stats)** · **[Contact](#-lets-connect)**
+**[About](#-about-me)** · **[Services](#-what-i-can-build-for-you)** · **[Tech](#-my-tech-orbit)** · **[Projects](#-featured-projects)** · **[Stats](#-github-stats)** · **[Contact](#-lets-connect)**
 
 </div>
 
@@ -43,9 +43,11 @@ const sahil = {
 };
 ```
 
-### 🎯 What I can build for you
+---
 
-| | |
+## 🎯 What I Can Build for You
+
+| Service | What you get |
 | :-- | :-- |
 | 🌐 **Business websites** | Clean, fast, mobile-first sites for shops and small businesses |
 | 🈳 **Bilingual sites** | English + हिंदी with a simple language switch |
