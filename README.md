@@ -21,7 +21,7 @@
 
 <br/><br/>
 
-**[About](#-about-me)** · **[Services](#-what-i-can-build-for-you)** · **[Tech](#-my-tech-orbit)** · **[Projects](#-featured-projects)** · **[Stats](#-github-stats)** · **[Contact](#-lets-connect)**
+**[About](#-about-me)** · **[Services](#-what-i-can-build-for-you)** · **[Tech](#-my-tech-orbit)** · **[Projects](#-featured-projects)** · **[Repos](#-my-repositories)** · **[Stats](#-github-stats)** · **[Contact](#-lets-connect)**
 
 </div>
 
@@ -102,6 +102,26 @@ A collection of my HTML & CSS practice work, where I learned layouts, Flexbox, G
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Color Picker Box
+A box that changes color when you click one of 5 color circles. Built with only HTML & CSS, using hidden radio buttons and the `:has()` selector, with no JavaScript.
+
+`HTML` `CSS`
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 Portfolio
+My personal portfolio website, where I show my work, skills and how to reach me.
+
+`HTML` `CSS`
+
+**[📁 View Repo](https://github.com/sahil67-sn/Portfolio)**
+
+</td>
+</tr>
 </table>
 
 <details>
@@ -115,6 +135,21 @@ A collection of my HTML & CSS practice work, where I learned layouts, Flexbox, G
 - 📱 Fully responsive, no framework, no build step
 
 </details>
+
+---
+
+## 📂 My Repositories
+
+<div align="center">
+
+| # | Repository | Language |
+| :-: | :-- | :-: |
+| 1 | [**sahil67-sn**](https://github.com/sahil67-sn/sahil67-sn) <br/> <sub>My GitHub profile README</sub> | Markdown |
+| 2 | [**Portfolio**](https://github.com/sahil67-sn/Portfolio) <br/> <sub>Personal portfolio website</sub> | 🟠 HTML |
+| 3 | [**Assignments_**](https://github.com/sahil67-sn/Assignments_) <br/> <sub>HTML & CSS practice work</sub> | 🟠 HTML |
+| 4 | [**SR_mattress**](https://github.com/sahil67-sn/SR_mattress) <br/> <sub>Bilingual mattress business website</sub> | 🟠 HTML |
+
+</div>
 
 ---
 
