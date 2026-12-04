@@ -105,20 +105,15 @@ A collection of my HTML & CSS practice work, where I learned layouts, Flexbox, G
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 Color Picker Box
-A box that changes color when you click one of 5 color circles. Built with only HTML & CSS, using hidden radio buttons and the `:has()` selector, with no JavaScript.
-
-`HTML` `CSS`
-
-</td>
-<td width="50%" valign="top">
-
 ### 💼 Portfolio
 My personal portfolio website, where I show my work, skills and how to reach me.
 
 `HTML` `CSS`
 
-**[📁 View Repo](https://github.com/sahil67-sn/Portfolio)**
+**[🔗 Live Site](https://sahil67-sn.github.io/Portfolio/)**
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
