@@ -183,7 +183,7 @@ Have a website idea or want to work together? I'm happy to chat. Aap Hindi mein 
 
 <br/><br/>
 
-*"Make it work, make it right, make it pretty."*
+*"Make it work, make it right, make it pretty 🙃"*
 
 <br/>
 
