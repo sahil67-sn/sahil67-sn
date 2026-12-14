@@ -64,6 +64,7 @@ const sahil = {
 
 <br/>
 
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
@@ -115,6 +116,13 @@ My personal portfolio website, where I show my work, skills and how to reach me.
 </td>
 <td width="50%" valign="top">
 
+### 💻 C Assignments
+My C programming practice from BCA, with the question, code and output for each program.
+
+`C` `HTML` `CSS`
+
+**[🔗 Live Site](https://sahil67-sn.github.io/C-Assignments/)**
+
 </td>
 </tr>
 </table>
@@ -143,6 +151,7 @@ My personal portfolio website, where I show my work, skills and how to reach me.
 | 2 | [**Portfolio**](https://github.com/sahil67-sn/Portfolio) <br/> <sub>Personal portfolio website</sub> | 🟠 HTML |
 | 3 | [**Assignments_**](https://github.com/sahil67-sn/Assignments_) <br/> <sub>HTML & CSS practice work</sub> | 🟠 HTML |
 | 4 | [**SR_mattress**](https://github.com/sahil67-sn/SR_mattress) <br/> <sub>Bilingual mattress business website</sub> | 🟠 HTML |
+| 5 | [**C-Assignments**](https://github.com/sahil67-sn/C-Assignments) <br/> <sub>C programming practice</sub> | C |
 
 </div>
 
