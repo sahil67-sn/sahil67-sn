@@ -15,7 +15,6 @@
 <img src="https://img.shields.io/badge/Based%20in-Ajmer-F472B6?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 <br/><br/>
-<!-- img -->
 <img src="https://komarev.com/ghpvc/?username=sahil67-sn&label=Profile+Views&color=7C3AED&style=flat-square" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/sahil67-sn?label=Followers&style=flat-square&color=58A6FF&logo=github" alt="Followers" />
 
